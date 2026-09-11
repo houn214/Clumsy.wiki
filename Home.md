@@ -6,8 +6,8 @@
 <details>
 <summary><b>몬스터 목록</b></summary>
 
-[[슬라임]]
-[[크아킨]]
+*[[슬라임]]
+*[[크아킨]]
 
 </details>
 
